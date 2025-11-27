@@ -8,6 +8,14 @@ This project contains two screens and demonstrates UI state handling, argument p
 
 ---
 
+## 📥 Download APK
+
+You can download and test the app using the link below:
+
+👉 **APK Download:** https://drive.google.com/file/d/1xY4rYA0d6I8oOKcjLkV3awMC8djaHDC4/view
+
+---
+
 ## 🚀 Features
 
 ### 📌 Jetpack Compose UI
@@ -32,8 +40,7 @@ This project contains two screens and demonstrates UI state handling, argument p
 
 ### 🔹 First Screen
 - User enters **name** and **age**
-- On button click → navigates to Second Screen:
-
+- On button click → navigates to Second Screen
 
 ### 🔹 Second Screen
 - Reads and displays name & age from route arguments  
